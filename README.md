@@ -1,0 +1,1 @@
+# estruturador-de-agentes
